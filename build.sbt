@@ -4,7 +4,7 @@ lazy val root = project
   .settings(
     name := "zio-practices",
     version := "0.1",
-    scalaVersion := "2.13.14",
+    scalaVersion := "3.10.1",
     scalacOptions ++= Seq(
       //"-Xfatal-warnings",
       "-Ymacro-annotations"
